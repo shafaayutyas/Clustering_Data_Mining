@@ -172,7 +172,7 @@ Implementasi menggunakan Python dan Jupyter Notebook dengan library:
 1. Clone repository:
 
    ```bash
-   git clone URL_REPOSITORY
+   git clone https://github.com/shafaayutyas/Clustering_Data_Mining.git
    ```
 
 2. Masuk ke direktori proyek:
