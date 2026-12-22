@@ -1,18 +1,12 @@
 # Clustering K-Means dan Hierarchical Clustering
 
-## Identitas
-
-- **Nama:** Shafa Ayutyas Dewi
-- **NIM:** 124140168
 - **Studi Kasus:** Pengelompokan Nilai Mahasiswa (UTS dan UAS)
 - **Algoritma:** K-Means dan Agglomerative Hierarchical Clustering
 
 ## Deskripsi Proyek
-
 Proyek ini merupakan implementasi metode *unsupervised learning* untuk mengelompokkan mahasiswa berdasarkan kemiripan nilai Ujian Tengah Semester (UTS) dan Ujian Akhir Semester (UAS).
 
 Dua algoritma clustering diterapkan pada dataset yang sama:
-
 1. **K-Means Clustering**, yaitu algoritma yang mengelompokkan data berdasarkan jarak terhadap centroid.
 2. **Hierarchical Clustering (Agglomerative)**, yaitu algoritma yang menggabungkan data atau cluster terdekat secara bertahap.
 
